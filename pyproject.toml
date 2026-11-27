@@ -29,7 +29,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/DialgemAI/dialgem-sdk-python"
+Homepage = "https://dialgem.com"
+Documentation = "https://docs.dialgem.com"
+Source = "https://github.com/DialgemAI/dialgem-sdk-python"
 Issues = "https://github.com/DialgemAI/dialgem-sdk-python/issues"
 
 [project.optional-dependencies]
